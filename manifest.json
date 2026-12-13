@@ -1,0 +1,17 @@
+{
+  "name": "WAHAJ - وهج",
+  "short_name": "WAHAJ",
+  "description": "تطبيق وهج لقراءة القرآن الكريم",
+  "start_url": "/QuranApp/",
+  "display": "standalone",
+  "background_color": "#0B3D2E",
+  "theme_color": "#0B3D2E",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
