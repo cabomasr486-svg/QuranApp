@@ -165,5 +165,10 @@ let azkarData=[{t:'أذكار الصباح',d:'أصبحنا وأصبح المل�
 function renderAzkar2(){let box=document.getElementById('azkarList2');if(!box)return;box.innerHTML='';azkarData.forEach((a,idx)=>{let d=document.createElement('div');d.className='ayah-card';d.innerHTML='<b style="color:gold">'+a.t+'</b><br>'+a.d+'<br><button class="glass" onclick="copyAzkar('+idx+')" style="width:auto!important;padding:8px 14px!important;border-radius:50px!important">📋 نسخ</button>';box.appendChild(d);});}
 function copyAzkar(i){navigator.clipboard.writeText(azkarData[i].d);showToast('اتنسخت 📋');}
 </script>
+  <script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('pwabuilder-sw.js');
+  }
+  </script>
 </body>
 </html>
