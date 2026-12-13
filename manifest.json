@@ -1,36 +1,39 @@
 {
-  "name": "WAHAJ - وهج",
-  "short_name": "WAHAJ",
-  "description": "تطبيق وهج لقراءة القرآن الكريم",
-  "start_url": "/QuranApp/",
+  "name": "Wahaj - Quran App",
+  "short_name": "Wahaj",
+  "description": "Wahaj Quran App - Read and listen to the Holy Quran",
+  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0B3D2E",
   "theme_color": "#0B3D2E",
+  "orientation": "portrait",
+  "scope": "./",
+  "lang": "ar",
+  "categories": ["books", "education", "lifestyle"],
   "icons": [
-    
-  {
-    "src": "icon-192.png",
-    "sizes": "192x192",
-    "type": "image/png",
-    "purpose": "any"
-  },
-  {
-    "src": "icon-192.png",
-    "sizes": "192x192",
-    "type": "image/png",
-    "purpose": "maskable"
-  },
-  {
-    "src": "icon-512.png",
-    "sizes": "512x512",
-    "type": "image/png",
-    "purpose": "any"
-  },
-  {
-    "src": "icon-512.png",
-    "sizes": "512x512",
-    "type": "image/png",
-    "purpose": "maskable"
-  }
-]
-  }   
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
